@@ -1,0 +1,13 @@
+{
+  "task_id": "task_20260908_0002",
+  "contract_version": "result-envelope-v1",
+  "model": "provider-b/model-v1",
+  "confidence": 0.91,
+  "verifier_verdict": "pass",
+  "result": {
+    "artifact_path": "build/output-42.json",
+    "record_count": 128
+  },
+  "ambiguities": [],
+  "completed_at": "2026-09-08T04:20:31Z"
+}

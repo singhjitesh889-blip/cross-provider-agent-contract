@@ -1,0 +1,13 @@
+{
+  "name": "cross-provider-agent-contract",
+  "version": "1.0.0",
+  "description": "A shared handoff spec so agents from different AI vendors pass work without trusting each other's raw output.",
+  "type": "module",
+  "scripts": {
+    "validate": "node src/validate.mjs examples/envelope-implementation-agent.json",
+    "validate:invalid": "node src/validate.mjs examples/envelope-invalid.json",
+    "demo": "node src/demo.mjs"
+  },
+  "license": "MIT",
+  "author": "Jitesh Kumar Singh"
+}

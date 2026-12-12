@@ -1,0 +1,15 @@
+{
+  "task_id": "task_20260908_0001",
+  "contract_version": "result-envelope-v1",
+  "model": "provider-a/model-v2",
+  "confidence": 0.62,
+  "verifier_verdict": "needs_review",
+  "result": {
+    "observed_item": "raw-source-42",
+    "extracted_fields": { "title": "sample item title", "category": "unclear" }
+  },
+  "ambiguities": [
+    "category field could not be confidently classified — two candidate labels scored within 0.05 of each other"
+  ],
+  "completed_at": "2026-09-08T04:12:00Z"
+}

@@ -1,0 +1,9 @@
+{
+  "task_id": "task_20260908_0004",
+  "contract_version": "result-envelope-v1",
+  "model": "provider-a/model-v2",
+  "confidence": 1.4,
+  "verifier_verdict": "maybe",
+  "result": {},
+  "completed_at": "2026-09-08T05:00:00Z"
+}
